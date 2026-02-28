@@ -43,9 +43,21 @@ npm run preview
 
 ## GitHub Pages deployment
 
+**Option A – GitHub Actions (recommended)**
+
 1. In the repo **Settings → Pages**, set **Source** to **GitHub Actions**.
-2. The workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) runs on every push to `main`. It builds the app with the correct base path and deploys to GitHub Pages.
-3. If your repo name is not `portfolio`, the workflow uses `VITE_BASE_PATH` from the repo name automatically. The site will be at `https://<username>.github.io/<repo-name>/`.
+2. The workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) runs on push to `deployment` (or trigger it manually via **Actions**). It builds the app with the correct base path and deploys to GitHub Pages.
+3. If your repo name is not `portfolio`, the workflow sets `VITE_BASE_PATH` from the repo name. The site will be at `https://<username>.github.io/<repo-name>/`.
+
+**Option B – Manual deploy**
+
+To build and push the `dist/` folder to the `gh-pages` branch (use if **Pages** is set to “Deploy from a branch” → `gh-pages`):
+
+```bash
+npm run deploy
+```
+
+This runs `predeploy` (build) then publishes `dist/` to the `gh-pages` branch via the `gh-pages` package.
 
 ## Personal info
 

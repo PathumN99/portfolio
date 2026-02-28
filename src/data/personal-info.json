@@ -1,5 +1,18 @@
 {
-  "name": "Your Name",
-  "tagline": "Hello World",
-  "greeting": "Hello, World!"
+  "name": "Pathum Nakandala",
+  "role": "Software Engineer & AI Developer",
+  "greeting": "Hello, I'm",
+  "avatar": "developer_avatar.svg",
+  "cvUrl": "#",
+  "contactUrl": "/contact",
+  "social": {
+    "linkedin": "https://lk.linkedin.com/in/pathum-nakandala-06b510198",
+    "github": "https://github.com/PathumN99"
+  },
+  "nav": [
+    { "label": "About", "path": "/about" },
+    { "label": "Experience", "path": "/experience" },
+    { "label": "Projects", "path": "/projects" },
+    { "label": "Contact", "path": "/contact" }
+  ]
 }

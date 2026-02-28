@@ -4,13 +4,9 @@ import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 
 // GitHub Pages serves from https://<user>.github.io/<repo>/
-// In production use repo base; in dev use "/" for simpler localhost URLs.
-const base =
-  process.env.VITE_BASE_PATH ??
-  (process.env.NODE_ENV === "production" ? "/portfolio/" : "/");
 
 export default defineConfig({
-  base,
+  base: "/portfolio/",
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {

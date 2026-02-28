@@ -1,13 +1,19 @@
-import personalInfo from "@/data/personal-info.json";
-import { Button } from "@/components/ui/button";
+import { Routes, Route } from "react-router-dom";
+import { Layout } from "@/components/Layout";
+import { HomePage } from "@/pages/HomePage";
+import { UnderConstruction } from "@/pages/UnderConstruction";
 
 function App() {
   return (
-    <div className="flex min-h-svh flex-col items-center justify-center gap-4 p-8">
-      <h1 className="text-4xl font-bold tracking-tight">{personalInfo.greeting}</h1>
-      <p className="text-muted-foreground">{personalInfo.tagline}</p>
-      <Button>{personalInfo.name}</Button>
-    </div>
+    <Routes>
+      <Route path="/" element={<Layout />}>
+        <Route index element={<HomePage />} />
+        <Route path="about" element={<UnderConstruction />} />
+        <Route path="experience" element={<UnderConstruction />} />
+        <Route path="projects" element={<UnderConstruction />} />
+        <Route path="contact" element={<UnderConstruction />} />
+      </Route>
+    </Routes>
   );
 }
 

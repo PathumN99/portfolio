@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pathum Nakandala</title>
+    <script>
+      (function () {
+        const stored = localStorage.getItem("portfolio-theme");
+        const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const isDark = stored === "dark" || (stored !== "light" && prefersDark);
+        document.documentElement.classList.toggle("dark", isDark);
+      })();
+    </script>
+    <script type="module" crossorigin src="/portfolio/assets/index-DRJRi4Sv.js"></script>
+    <link rel="stylesheet" crossorigin href="/portfolio/assets/index-D54S-H94.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
